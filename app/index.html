@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HomeLedger — Household Budget Planner</title>
+<meta name="description" content="HomeLedger is a household budget planner: plan the month, track every dollar, pay off debt and reach savings goals. Your numbers stay in your browser.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#/" aria-label="HomeLedger home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" width="30" height="30"><rect x="2" y="4" width="28" height="24" rx="4" fill="#0e7a5f"/><path d="M7 20h18M7 14h18M7 8h18" stroke="#fff" stroke-width="2" stroke-linecap="round"/><circle cx="23" cy="22" r="4" fill="#f4b942" stroke="#fff" stroke-width="1.5"/></svg>
+      </span>
+      <span class="brand-name">HomeLedger</span>
+      <span class="brand-tag">household budget planner</span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#/" data-nav="dashboard">Dashboard</a>
+      <a href="#/budget" data-nav="budget">Budget</a>
+      <a href="#/transactions" data-nav="transactions">Transactions</a>
+      <a href="#/goals" data-nav="goals">Goals</a>
+      <a href="#/debt" data-nav="debt">Debt payoff</a>
+      <a href="#/tools" data-nav="tools">Calculators</a>
+      <a href="#/guide" data-nav="guide">Guide</a>
+    </nav>
+  </div>
+</header>
+<main id="app" class="wrap" tabindex="-1"></main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p><strong>HomeLedger</strong> — a household budget planner that runs entirely in your browser. Your figures are saved on this device only, in local storage; nothing is sent anywhere.</p>
+    <p>Sample household: the Rivera family, November 2026. Edit any number — the whole site recalculates. <a href="#/guide">How to budget</a> · <button type="button" class="linklike" id="reset-demo">Reset sample data</button></p>
+  </div>
+</footer>
+</body>
+</html>
